@@ -10,3 +10,4 @@ fastapi
 uvicorn
 google-genai
 PyYAML
+sqlglot
