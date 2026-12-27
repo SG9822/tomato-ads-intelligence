@@ -5,6 +5,15 @@ import streamlit as st
 import plotly.express as px
 import plotly.graph_objects as go
 
+import os
+
+# Load Streamlit Cloud secrets into environment variables
+try:
+    for key, value in st.secrets.items():
+        os.environ[key] = str(value)
+except Exception:
+    pass
+
 from database import (
     get_executive_kpis,
     get_monthly_gmv,
