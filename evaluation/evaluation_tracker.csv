@@ -1,0 +1,22 @@
+
+test_id,category,question,sql_generated,expected_result,actual_result,accuracy,status
+1,Complex business analysis,Top 5 restaurants by advertising spend relative to delivered GMV,,,,,Pending
+2,Advertising performance,Which city has the highest CTR?,,,,,Pending
+3,Sales and revenue analysis,Which 10 restaurants have the highest delivered GMV?,,,,,Pending
+4,Advertising performance,Which campaign has the highest advertising spend?,,,,,Pending
+5,Restaurant performance,Which restaurant has the highest average order value?,,,,,Pending
+6,Customer and order analysis,Which platform has the highest number of delivered orders?,,,,,Pending
+7,Sales and revenue analysis,What is the total delivered GMV by city?,,,,,Pending
+8,Advertising performance,What is the monthly advertising spend trend?,,,,,Pending
+9,Restaurant performance,Which restaurants have the highest delivered order count?,,,,,Pending
+10,Customer and order analysis,What is the distribution of order statuses?,,,,,Pending
+11,Sales and revenue analysis,What is the monthly delivered GMV trend?,,,,,Pending
+12,Advertising performance,Which cuisine has the highest advertising spend?,,,,,Pending
+13,Restaurant performance,Which restaurants have the highest ratings?,,,,,Pending
+14,Customer and order analysis,What are the top 10 customers by delivered order value?,,,,,Pending
+15,Time-series analysis,Compare delivered GMV between consecutive months,,,,,Pending
+16,Time-series analysis,Which city had the highest delivered GMV in August 2026?,,,,,Pending
+17,Advertising performance,Which platform generated the most ad clicks?,,,,,Pending
+18,Complex business analysis,Identify restaurants with increasing advertising spend and declining delivered GMV,,,,,Pending
+19,Complex business analysis,Calculate attributed ROAS by restaurant,,,,,Pending
+20,Complex business analysis,Which restaurants have high order volume but low average order value?,,,,,Pending

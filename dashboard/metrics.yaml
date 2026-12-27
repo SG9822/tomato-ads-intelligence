@@ -1,0 +1,11 @@
+delivered_gmv: SUM(items_value_inr) from fact_orders where status = 'delivered'
+aov: delivered_gmv / delivered order count
+order_status_values: [delivered, cancelled, payment_failed]
+ad_spend: SUM(cost_inr) from fact_ad_clicks
+ctr_percent: 100 * clicks / SUM(impressions); aggregate each separately before joining
+attributed_orders: delivered orders by the same customer at the same restaurant within 7 days after a click, each order counted once
+attributed_roas: attributed order items_value_inr / ad_spend
+conversion_rate_percent: 100 * clicks followed by an attributed order / clicks
+joins: fact_ad_impressions to dim_campaign on campaign_key, then to dim_restaurant on restaurant_id
+weeks: week 1 starts 2026-04-06, so week 21 is 2026-08-24 to 2026-08-30. Do not use dim_date.week_number.
+data_range: 2026-04-06 to 2026-10-04
